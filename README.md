@@ -1,2 +1,2 @@
-# Nexus-UI
+# Onyx-UI
 a new upcoming ui library
