@@ -633,4 +633,4 @@ Onyx UI branding and customization: **IDKLua**.
 Some code has been taken from Luna ui (only the button icons).
 
 ## Extra notes
-yes i had to wright all of this 😭
+yes i had to write all of this 😭
